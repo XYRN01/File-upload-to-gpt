@@ -1,0 +1,98 @@
+DESAIN FINAL untuk CorelDRAW - cara pasang
+==========================================
+
+Plugin gratis, tanpa lisensi, boleh dipasang di komputer mana saja.
+Butuh: Windows 10/11, CorelDRAW X7 sampai versi terbaru, koneksi internet.
+
+
+CARA CEPAT (disarankan)
+-----------------------
+1. Klik kanan zip > Extract All (Ekstrak Semua).
+2. Simpan pekerjaan dan TUTUP CorelDRAW.
+3. Buka folder hasil ekstrak, klik dua kali PASANG.cmd.
+   - Bila muncul "Windows protected your PC": klik "More info" > "Run anyway".
+   - Bila muncul peringatan keamanan "Open File": klik Run (Jalankan).
+   - Izinkan permintaan administrator (Yes).
+   PASANG.cmd membuka blokir Windows, memasang ke semua CorelDRAW X7 sampai
+   terbaru, dan memasang WebView2 otomatis bila belum ada (butuh internet). Tunggu sampai tertulis "Selesai".
+4. Lanjut ke bagian C (membuka panel).
+Bila cara cepat gagal, pakai cara manual A dan B di bawah.
+
+
+A. SEBELUM MENGEKSTRAK ZIP (WAJIB untuk cara manual)
+----------------------------------
+1. Klik kanan berkas zip yang baru diunduh > Properties.
+2. Di bagian bawah tab General, centang "Unblock" (Buka blokir), lalu OK.
+   (Bila tidak ada pilihan Unblock, lewati langkah ini.)
+   Tanpa langkah ini Windows memblokir berkas plugin, dan panel DESAIN FINAL
+   di CorelDRAW hanya tampil putih/kosong.
+3. Klik kanan zip > Extract All (Ekstrak Semua).
+   Hasilnya: folder "DesainFinal", folder "alat", PASANG.cmd, dan berkas petunjuk ini.
+
+
+B. MEMASANG
+-----------
+1. Simpan pekerjaan dan TUTUP CorelDRAW.
+2. Cari folder program CorelDRAW:
+   klik kanan ikon CorelDRAW di desktop/Start > Open file location
+   (bila yang terbuka folder shortcut, klik kanan lagi > Open file location).
+   Folder yang benar berisi CorelDRW.exe, biasanya:
+     C:\Program Files\Corel\CorelDRAW Graphics Suite\<nomor versi>\Programs64
+     C:\Program Files\Corel\CorelDRAW Graphics Suite <tahun>\Programs64
+     C:\Program Files\Corel\CorelDRAW Graphics Suite X7\Programs64
+   (CorelDRAW 32 bit: folder "Programs" di C:\Program Files (x86)\Corel\...)
+3. Buka folder "Addons" di dalamnya.
+4. Salin folder "DesainFinal" (hasil ekstrak) ke dalam folder Addons itu, LENGKAP dengan
+   subfolder "lib" dan "runtimes" di dalamnya.
+   Bila Windows meminta izin administrator, klik Continue (Lanjutkan).
+   Hasil akhirnya: ...\Programs64\Addons\DesainFinal\DesainFinal.dll
+5. Punya lebih dari satu versi CorelDRAW? Ulangi langkah 2-4 untuk tiap versi.
+
+
+C. MEMBUKA PANEL
+----------------
+1. Buka CorelDRAW.
+2. Menu Window > Dockers > DESAIN FINAL (atau tekan Ctrl+Alt+D).
+3. Tekan "Masuk" di panel. Browser terbuka di desainfinal.com:
+   masuk dengan akun DESAIN FINAL (Google), lalu tekan "Hubungkan".
+4. Pakai Koin DF untuk memproses (harga tampil di tombol Proses).
+   Isi Koin DF sendiri lewat Midtrans di desainfinal.com/plugin-corel
+   (bagian "Isi Koin DF"), atau lewat admin DESAIN FINAL di WhatsApp.
+   Koin DF tidak kedaluwarsa. Bila proses gagal karena sistem,
+   Koin DF kembali otomatis.
+
+
+D. BILA ADA MASALAH
+-------------------
+- Panel DESAIN FINAL putih/kosong: berkas masih diblokir Windows (langkah A
+  terlewat). Tutup CorelDRAW, hapus folder Addons\DesainFinal, ulangi dari
+  langkah A dengan zip yang sudah di-Unblock. Atau buka PowerShell sebagai
+  administrator dan jalankan (ganti alamat dengan folder Addons Anda):
+    Get-ChildItem "C:\Program Files\Corel\CorelDRAW Graphics Suite\25\Programs64\Addons\DesainFinal" -Recurse | Unblock-File
+- Menu DESAIN FINAL tidak ada di Window > Dockers:
+  pastikan folder ada di ...\Addons\DesainFinal (bukan Addons\DesainFinal\DesainFinal),
+  lalu buka ulang CorelDRAW.
+  Pada workspace lama, menu bisa ada di bagian bawah daftar Dockers.
+- Panel kosong atau "Butuh koneksi internet": periksa internet, tekan "Coba lagi".
+- Panel "WebView2 belum terpasang" / "Panel web tidak bisa dimulai":
+  1) Tutup CorelDRAW.
+  2) Pasang "Microsoft Edge WebView2 Runtime" dari situs resmi Microsoft:
+     https://go.microsoft.com/fwlink/p/?LinkId=2124703
+     (biasanya sudah ada di Windows 10/11; bila dibilang sudah terpasang, lanjut).
+  3) Buka CorelDRAW lagi, buka panel DESAIN FINAL.
+  Panel menampilkan penyebab, kode, dan tombol "Coba lagi". Windows 7/8 tidak
+  didukung (WebView2 tidak lagi tersedia di sana).
+  Masih gagal? Kirim berkas log (alamat di bawah) ke admin DESAIN FINAL.
+- Catatan kesalahan: %LOCALAPPDATA%\DesainFinal\log\desainfinal.log
+
+
+E. MEMPERBARUI / MENCOPOT
+-------------------------
+- Perbarui: unduh zip terbaru, ekstrak, lalu jalankan PASANG.cmd lagi
+  (isi lama diganti otomatis). Cara manual: tutup CorelDRAW, hapus folder
+  Addons\DesainFinal yang lama, lalu salin folder DesainFinal versi baru (langkah B).
+- Copot (uninstall): tutup CorelDRAW, klik dua kali HAPUS.cmd, setujui izin
+  administrator (Yes). Plugin dilepas dari semua CorelDRAW; HAPUS.cmd juga
+  menawarkan menghapus data plugin (%LOCALAPPDATA%\DesainFinal: log dan sesi
+  masuk panel). Cara manual: hapus folder Addons\DesainFinal tiap CorelDRAW.
+  Saldo Koin DF tetap tersimpan di akun.
